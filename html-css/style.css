@@ -1,0 +1,120 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color:#f4f4f4;
+    padding:40px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.intro{
+    margin:15px 0;
+}
+
+.topics{
+    margin-top:20px;
+}
+
+.topics ul{
+    margin-left:20px;
+}
+
+.topics li{
+    margin:8px 0;
+}
+
+.practice-section{
+    margin-top:30px;
+    padding:20px;
+    border:2px dashed #cccccc;
+    border-radius:8px;
+    background:#fafafa;
+}
+
+button{
+    background-color:blue;
+    color:white;
+    border:none;
+    padding:10px 14px;
+    margin:8px 4px;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+#para{
+    color:blue;
+    background-color:yellow;
+    padding:8px;
+    margin:10px 0;
+}
+
+.box{
+    height:100px;
+    width:100px;
+    border:1px solid brown;
+    margin:8px 0;
+    text-align:center;
+    line-height:100px;
+    background-color:cadetblue;
+}
+
+#SUPER{
+    height:100px;
+    width:200px;
+    background-color:dodgerblue;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+#FRUITS{
+    width:250px;
+    background-color:dodgerblue;
+    color:white;
+    padding:15px;
+    margin:15px 0;
+}
+
+.content{
+    color:red;
+}
+
+.newClass{
+    background-color:green;
+}
+
+#div{
+    height:100px;
+    width:200px;
+    background-color:dodgerblue;
+    color:wheat;
+    border:1px solid black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:10px;
+}
+
+.dark{
+    background-color:black;
+    color:white;
+}
+
+.light{
+    background-color:white;
+    color:black;
+}
